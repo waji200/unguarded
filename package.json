@@ -1,0 +1,49 @@
+{
+  "name": "unguarded",
+  "version": "0.1.0",
+  "description": "Finds the server actions and API routes in your Next.js app that never check who is calling.",
+  "type": "module",
+  "bin": {
+    "unguarded": "src/cli.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "keywords": [
+    "nextjs",
+    "server-actions",
+    "security",
+    "authentication",
+    "authorization",
+    "api-routes",
+    "cli"
+  ],
+  "author": "Wajahat Baig (https://github.com/waji200)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/waji200/unguarded.git"
+  },
+  "bugs": "https://github.com/waji200/unguarded/issues",
+  "homepage": "https://github.com/waji200/unguarded#readme",
+  "dependencies": {
+    "@babel/parser": "^7.29.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}
