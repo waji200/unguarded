@@ -84,7 +84,7 @@
 </g>
 <g class="l" style="animation-delay:3.15s">
 <text x="40.9" y="622" textLength="303.5" class="b" style="fill:#82cfff">These leave it to row level security</text>
-<text x="361.2" y="622" textLength="699.7" class="d">They use Supabase as the visitor, so your policies decide. whosees tries those out.</text>
+<text x="361.2" y="622" textLength="295.1" class="d">Supabase decides, by your policies.</text>
 </g>
 <g class="l" style="animation-delay:3.20s">
 <text x="40.9" y="664" textLength="8.4" style="fill:#82cfff">●</text>

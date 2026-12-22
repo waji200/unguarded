@@ -18,7 +18,7 @@ const GROUPS = /** @type {const} */ ([
   ['open', red, 'Anyone can call these', 'They change something and never ask who is calling.'],
   ['ignored', red, 'These ask who is calling and ignore the answer', ''],
   ['reads', yellow, 'Anyone can read through these', 'Fine for public data.'],
-  ['rls', cyan, 'These leave it to row level security', 'They use Supabase as the visitor, so your policies decide. whosees tries those out.'],
+  ['rls', cyan, 'These leave it to row level security', 'Supabase decides, by your policies.'],
 ])
 
 try {
