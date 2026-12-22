@@ -57,4 +57,6 @@ That also means two things it can't do. It doesn't know whether a check is *righ
 
 The list of actions was compared with the one `next build` 16 writes for the [test app](test/fixtures/guest-house), and matched.
 
+Want someone to lock these down in your app? [Hire me on Upwork](https://www.upwork.com/freelancers/~01bb8851350d60c242).
+
 MIT © Wajahat Baig
